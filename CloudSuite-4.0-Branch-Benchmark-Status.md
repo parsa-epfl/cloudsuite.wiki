@@ -1,0 +1,45 @@
+:heavy_check_mark:: Done  :heavy_multiplication_x::Failed  :construction:: Not Supported  :running::Being Tested
+
+Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Owner
+-|-|-|-|-|-|-|-
+data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x: #330|Shanqing
+data-caching|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|RELEASED
+data-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_multiplication_x:[2]|Shanqing
+django-workload|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|graphite-webtier: :construction:|:construction:|Shanqing
+in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x:[3]|Shanqing
+fb-oss-performance|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:|Ali
+graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:|Ali
+media-streaming|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:|Ali
+web-search|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:construction:|:construction:|Ali
+web-serving|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:|Ali
+
+
+Dataset|Build on x86|Build on ARM|Build on RISC-V|Required by
+-|-|-|-|-
+twitter-dataset-graph|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graph-analytics
+movielens-dataset|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-
+java:openjdk11|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|hadoop:2.10.1 cassandra:3.11.6 django:graphite-statsd memcached:1.6.6 siege:4.0.3rc3 spark:2.4.5 faban:1.4 web-serving web-search
+hadoop:2.10.1|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|data-analytics
+cassandra:3.11.6|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|data-caching data-serving django-workload:cassandra
+django:graphite-statsd|:heavy_check_mark:|:heavy_check_mark:|:construction:|django-workload:graphite
+memcached:1.6.6|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|django-workload:memcached web-serving
+siege:4.0.3rc3|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|django-workload:siege fb-oss-performance
+spark:2.4.5|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|in-memory-analytics  graph-analytics
+mysql:mariadb-10.3|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|web-serving fb-oss-performance
+hhvm:3.30|:heavy_check_mark:|:construction:|:construction:|fb-oss-performance
+java:adoptopenjdk8|:heavy_check_mark:|:heavy_check_mark:|:construction:|web-search
+faban:1.4|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|web-search web-serving
+
+
+[1]: May meet errors like "java.net.UnknownHostException". #317
+
+[2]: Cannot parse address inside docker:
+```
+Exception (org.apache.cassandra.exceptions.ConfigurationException) encountered during startup: Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
+ERROR [main] 2021-07-19 18:18:01,079 CassandraDaemon.java:774 - Exception encountered during startup: Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
+Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
+```
+
+[3]: `Task serialization failed: java.lang.StackOverflowError`.
+
+[4]: Scale factor: 2, Scale factor 30 is running
