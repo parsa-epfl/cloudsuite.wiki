@@ -1,8 +1,8 @@
 :heavy_check_mark:: Done  :heavy_multiplication_x::Failed  :construction:: Not Supported  :running::Being Tested
 
-Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Owner
--|-|-|-|-|-|-|-
-data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x: #330|Shanqing
+Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V
+-|-|-|-|-|-|-
+data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x:(#330)
 data-caching|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|RELEASED
 data-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_multiplication_x:[2]|Shanqing
 django-workload|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|graphite-webtier: :construction:|:construction:|Shanqing
