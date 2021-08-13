@@ -4,9 +4,9 @@ Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on
 -|-|-|-|-|-|-
 data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x:(#330)
 data-caching|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:
-data-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_multiplication_x:[2]
+data-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_multiplication_x:[1]
 django-workload|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|graphite-webtier: :construction:|:construction:
-in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x:[3]
+in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x:[2]
 fb-oss-performance|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:
 graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:
 media-streaming|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:
@@ -31,13 +31,11 @@ java:adoptopenjdk8|:heavy_check_mark:|:heavy_check_mark:|:construction:|web-sear
 faban:1.4|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|web-search web-serving
 
 
-[1]: May meet errors like "java.net.UnknownHostException". #317
-
-[2]: Cannot parse address inside docker:
+[1]: Cannot parse address inside docker:
 ```
 Exception (org.apache.cassandra.exceptions.ConfigurationException) encountered during startup: Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
 ERROR [main] 2021-07-19 18:18:01,079 CassandraDaemon.java:774 - Exception encountered during startup: Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
 Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
 ```
 
-[3]: `Task serialization failed: java.lang.StackOverflowError`.
+[2]: `Task serialization failed: java.lang.StackOverflowError`.
