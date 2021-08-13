@@ -1,17 +1,17 @@
 :heavy_check_mark:: Done  :heavy_multiplication_x::Failed  :construction:: Not Supported  :running::Being Tested
 
-Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V
+Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Owner
 -|-|-|-|-|-|-|-
-data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x: #330
-data-caching|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:
-data-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_multiplication_x:[2]
-django-workload|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|graphite-webtier: :construction:|:construction:
-in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x:[3]
-fb-oss-performance|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:
-graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:
-media-streaming|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:
-web-search|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:construction:|:construction:
-web-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:construction:|:construction:
+data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x: #330|Shanqing
+data-caching|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|RELEASED
+data-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_multiplication_x:[2]|Shanqing
+django-workload|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|graphite-webtier: :construction:|:construction:|Shanqing
+in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x:[3]|Shanqing
+fb-oss-performance|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:|Ali
+graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:|Ali
+media-streaming|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:|Ali
+web-search|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:construction:|:construction:|Ali
+web-serving|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:|Ali
 
 
 Dataset|Build on x86|Build on ARM|Build on RISC-V|Required by
@@ -41,3 +41,5 @@ Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:
 ```
 
 [3]: `Task serialization failed: java.lang.StackOverflowError`.
+
+[4]: Scale factor: 2, Scale factor 30 is running
