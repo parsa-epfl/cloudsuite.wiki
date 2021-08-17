@@ -8,7 +8,7 @@ data-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_c
 django-workload|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|graphite-webtier: :construction:|:construction:
 in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:x:[2]
 fb-oss-performance|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:
-graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:
+graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|x|:heavy_check_mark:|:heavy_check_mark:
 media-streaming|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:heavy_check_mark:|:heavy_check_mark:
 web-search|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-|:construction:|:construction:
 web-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:construction:|:construction:
