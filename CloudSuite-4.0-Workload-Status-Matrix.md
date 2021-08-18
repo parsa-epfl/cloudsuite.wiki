@@ -6,7 +6,7 @@ data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x: (#34
 data-caching|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:
 data-serving|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x:[1]
 django-workload|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graphite-webtier: :construction:|:construction:
-in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x: (#345)|:heavy_check_mark:|:x:[2]
+in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x: (#345)|:heavy_check_mark:|:x:(#323)
 fb-oss-performance|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:
 graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x: (#345)|:heavy_check_mark:|:heavy_check_mark:
 media-streaming|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:
@@ -37,5 +37,3 @@ Exception (org.apache.cassandra.exceptions.ConfigurationException) encountered d
 ERROR [main] 2021-07-19 18:18:01,079 CassandraDaemon.java:774 - Exception encountered during startup: Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
 Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
 ```
-
-[2]: `Task serialization failed: java.lang.StackOverflowError`.
