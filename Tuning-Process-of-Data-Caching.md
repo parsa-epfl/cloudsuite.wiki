@@ -15,13 +15,23 @@ Not ready to published, but can be useful for batching sweeping.
 
 Configuration: PARSA cluster node n125, Xeon X5670 @ 2.93GHz, 23GB DRAM
 
+1 Server Core: 10x SLO: 72K rps; 20x SLO: 84K r/s; 50x SLO: 122K rps
+
 ![](data-caching/1core.svg)
 
-![](data-caching/2core.svg)
+2 Server Cores: 10x SLO: 150K rps; 20x SLO: 180K r/s; 50x SLO: 290K rps
 
-![](data-caching/4core.svg)
+![](data-caching/2cores.svg)
 
-![](data-caching/8core.svg)
+4 Server Cores: 10x SLO: 300K rps; 20x SLO: 375K r/s; 50x SLO: 475K rps
 
-![](data-caching/12core.svg)
+![](data-caching/4cores.svg)
+
+8 Server Cores: 10x SLO: 300K rps; 20x SLO: 380K r/s; 50x SLO: between 450K rps to 460K rps. Peak throughput appears: 500K rps.
+
+![](data-caching/8cores.svg)
+
+12 Server Cores: 10x SLO: 350K rps; 20x SLO: 435K r/s; 50x SLO: between 475K rps to 485K rps. Peak throughput appears: 500K rps.
+
+![](data-caching/12cores.svg)
 
