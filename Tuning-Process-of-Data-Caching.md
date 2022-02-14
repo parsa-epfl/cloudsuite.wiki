@@ -1,9 +1,9 @@
 ### Steps
 - Fix the CPU frequency of the machine that will run the data caching server. Follow this [link](https://github.com/facebookarchive/oss-performance/blob/master/cpufreq.md). 
 - Isolate the server and client containers. E.g. If you have a dual-socket system, bind the server container to one NUMA node, and the client container to another NUMA node.
-- Set proper number of cores to the server container.
-- Measure the zero-load latency by applying small load (around 1000 rps). The zero-load latency should be similar when varying the number of cores used by server.
-- Sweep the load and record the throughput and latency on each applied load. Usually 100x zero latency is the range we have interest in.
+- Set a proper number of cores to the server container.
+- Measure the zero-load latency by applying a small load (around 1000 rps). The zero-load latency should be similar when varying the number of cores used by the server.
+- Sweep the load and record the throughput and latency on each applied load. Usually, 100x zero latency is the range we are interested in.
 
 ### Artefact
 
@@ -29,11 +29,11 @@ Zero-load latency: 100us.
 
 ![](data-caching/4cores.svg)
 
-8 Server Cores: 10x SLO: 300K rps; 20x SLO: 380K r/s; 50x SLO: between 450K rps to 460K rps. Peak throughput appears: 500K rps.
+8 Server Cores: 10x SLO: 300K rps; 20x SLO: 380K r/s; 50x SLO: between 450K rps to 460K rps. Peak throughput appears 500K rps.
 
 ![](data-caching/8cores.svg)
 
-12 Server Cores: 10x SLO: 350K rps; 20x SLO: 435K r/s; 50x SLO: between 475K rps to 485K rps. Peak throughput appears: 500K rps.
+12 Server Cores: 10x SLO: 350K rps; 20x SLO: 435K r/s; 50x SLO: between 475K rps to 485K rps. Peak throughput appears 500K rps.
 
 ![](data-caching/12cores.svg)
 
