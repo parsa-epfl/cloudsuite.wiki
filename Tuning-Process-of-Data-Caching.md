@@ -9,11 +9,13 @@
 
 https://github.com/Xusine1131/cloudsuite-tuning/tree/cs4/data-caching
 
-Not ready to published, but can be useful for batching sweeping.
+Not ready to be published, but can be useful for batching sweeping.
 
 ### Reference Result
 
 Configuration: PARSA cluster node n125, Xeon X5670 @ 2.93GHz, 23GB DRAM
+
+Zero-load latency: 100us.
 
 1 Server Core: 10x SLO: 72K rps; 20x SLO: 84K r/s; 50x SLO: 122K rps
 
