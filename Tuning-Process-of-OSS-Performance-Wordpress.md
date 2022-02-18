@@ -23,13 +23,13 @@ Workload running over HHVM: WordPress, which is generally believed to have no pr
 
 The number of HHVM threads is also varied.
 
-![](oss-performance/1core.svg)
+![](oss-wordpress/1core.svg)
 
-![](oss-performance/2cores.svg)
+![](oss-wordpress/2cores.svg)
 
-![](oss-performance/4cores.svg)
+![](oss-wordpress/4cores.svg)
 
-![](oss-performance/8cores.svg)
+![](oss-wordpress/8cores.svg)
 
 Notes:
 - Experiments assigning more than 1 core to the web server did not attain the point where 10x SLO is violated. More loads are necessary.
