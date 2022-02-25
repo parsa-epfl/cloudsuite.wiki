@@ -20,4 +20,7 @@ Warning: Failed to open http://localhost:8091/check-health (Failed to connect to
 
 ```
 
+After running curl to get the page at http://n125.parsacluster.epfl.ch:8090, a 502 Bad Gateway error appears.
+
 Tried with the latest oss-performance git repository, and it cannot find HHVM binary.
+
