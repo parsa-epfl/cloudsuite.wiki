@@ -7,8 +7,8 @@ data-caching*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_ch
 data-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x:[1] | YCSB
 django-workload*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graphite-webtier: :construction:|:construction: | Siege (Close)
 in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#323) | -
-fb-oss-performance*|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction:
-graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: | Siege (close)
+fb-oss-performance*|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction: | Siege (close)
+graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: 
 media-streaming|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: | 
 web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction: | Faban (close)
 web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:construction:|:construction: | Faban
