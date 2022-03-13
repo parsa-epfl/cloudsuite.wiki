@@ -1,1 +1,1 @@
-Welcome to the cloudsuite wiki!
+Welcome to the CloudSuite wiki!

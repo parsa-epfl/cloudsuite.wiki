@@ -34,4 +34,21 @@ The number of HHVM threads is also varied so that the maximum throughput is foun
 ![](oss-drupal8-page-cache/8cores.svg)
 
 
+### Reference Result (Without Page Cache)
+
+Same configuration as the one enabling page cache.
+
+Zero-load latency: 27.3ms
+
+
+![](oss-drupal8-no-cache/1core.svg)
+
+![](oss-drupal8-no-cache/2cores.svg)
+
+![](oss-drupal8-no-cache/4cores.svg)
+
+![](oss-drupal8-no-cache/8cores.svg)
+
+
+
 
