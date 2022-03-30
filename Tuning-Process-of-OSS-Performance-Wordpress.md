@@ -13,11 +13,14 @@ Not ready to be published, but can be useful for batching sweeping.
 
 ### Reference Result
 
-Configuration: PARSA cluster node n125, Xeon X5670 @ 2.93GHz, 23GB DRAM
+Configuration: PARSA clusters, Xeon X5670 @ 2.93GHz, 23GB DRAM
 
-Zero-load latency: 16ms
+Node n125: running database server, without any constraints.
+Node n133: Running HHVM and siege. They are in different NUMA nodes. 
 
-Research target: web server container. 4 cores are assigned to the database server. 
+Zero-load latency: 23ms
+
+Research target: web server container. No limitation for database.
 
 Workload running over HHVM: WordPress, which is generally believed to have no pressure on the database, since most of the operations are read.
 
@@ -29,10 +32,6 @@ The number of HHVM threads is also varied.
 
 ![](oss-wordpress/4cores.svg)
 
-![](oss-wordpress/8cores.svg)
-
-Notes:
-- Experiments assigning more than 1 core to the web server did not attain the point where 10x SLO is violated. More loads are necessary.
-- Experiment with 8 cores assigned to web server exhibits a non-proportional peak throughput. Currently doubting that the database server can be a bottleneck.
+![](oss-wordpress/6cores.svg)
 
 

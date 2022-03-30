@@ -3,11 +3,14 @@ The methodology are exactly the same as the ![Wordpress](./Tuning-Process-of-OSS
 
 ### Reference Result
 
-Configuration: PARSA cluster node n125, Xeon X5670 @ 2.93GHz, 23GB DRAM
+Configuration: PARSA clusters, Xeon X5670 @ 2.93GHz, 23GB DRAM
 
-Zero-load latency: 20ms
+Node n125: running database server, without any constraints.
+Node n133: Running HHVM and siege. They are in different NUMA nodes. 
 
-Research target: web server container. 4 cores are assigned to the database server. 
+Zero-load latency: 27ms
+
+Research target: web server container. No limitation for database.
 
 Workload running over HHVM: Mediawiki.
 
@@ -19,5 +22,5 @@ The number of HHVM threads is also varied.
 
 ![](oss-mediawiki/4cores.svg)
 
-![](oss-mediawiki/8cores.svg)
+![](oss-mediawiki/6cores.svg)
 
