@@ -11,7 +11,7 @@ https://github.com/Xusine1131/cloudsuite-tuning/tree/cs4/oss-performance
 
 Not ready to be published, but can be useful for batching sweeping.
 
-### Reference Result
+### Reference Result (HHVM)
 
 Configuration: PARSA clusters, Xeon X5670 @ 2.93GHz, 23GB DRAM
 
@@ -26,12 +26,32 @@ Workload running over HHVM: WordPress, which is generally believed to have no pr
 
 The number of HHVM threads is also varied.
 
-![](oss-wordpress/1core.svg)
+![](oss-wordpress-hhvm/1core.svg)
 
-![](oss-wordpress/2cores.svg)
+![](oss-wordpress-hhvm/2cores.svg)
 
-![](oss-wordpress/4cores.svg)
+![](oss-wordpress-hhvm/4cores.svg)
 
-![](oss-wordpress/6cores.svg)
+![](oss-wordpress-hhvm/6cores.svg)
 
 
+### Reference Result (FastCGI)
+
+Configuration: PARSA clusters, Xeon X5670 @ 2.93GHz, 23GB DRAM
+
+Node n125: running database server, without any constraints.
+Node n133: Running FastCGI and siege. They are in different NUMA nodes. 
+
+Zero-load latency: 23.9ms
+
+Research target: web server container. No limitation for database.
+
+We try to vary the number of threads that can be used by the FastCGI, but it does not influence the result.
+
+![](oss-wordpress-fastcgi/1core.svg)
+
+![](oss-wordpress-fastcgi/2cores.svg)
+
+![](oss-wordpress-fastcgi/4cores.svg)
+
+![](oss-wordpress-fastcgi/6cores.svg)
