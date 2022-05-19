@@ -1,17 +1,17 @@
 :heavy_check_mark:: Done  :heavy_multiplication_x::Failed  :construction:: Not Supported  :running::Being Tested
 
-Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Load generator|Tuned?
--|-|-|-|-|-|-|-|-
-data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#330)|-| No
-data-caching*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| open | [Link](Tuning-Process-of-Data-Caching.md)
-data-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x:[1] | YCSB (Close++) | No
-django-workload*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graphite-webtier: :construction:|:construction: | Siege (Close) | No
-in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#323) |- | No
-fb-oss-performance*|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction: | Siege (close) | No
-graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |-|No
-media-streaming*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |httperf|No
-web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction: | Faban (close) | No
-web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:construction:|:construction: | Faban | No
+Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Load generator|Tuned?|Automated|Instrumentation
+-|-|-|-|-|-|-|-|-|-|-
+data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#330)|-| No|:heavy_check_mark:|:heavy_multiplication_x:
+data-caching*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| open | [Link](Tuning-Process-of-Data-Caching.md)|:heavy_check_mark:|:heavy_multiplication_x:
+data-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x:[1] | YCSB (Close++) | :running:|:heavy_check_mark:|:heavy_multiplication_x:
+django-workload*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graphite-webtier: :construction:|:construction: | Siege (Close) | No |:heavy_multiplication_x:|:heavy_multiplication_x:
+in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#323) |- | No | :heavy_check_mark:|:heavy_multiplication_x:
+fb-oss-performance*|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction: | Siege (close) | :running: | :heavy_check_mark:|:heavy_multiplication_x:
+graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |-|No|:heavy_check_mark:|:heavy_multiplication_x:
+media-streaming*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |httperf|:running:|:heavy_check_mark:|:heavy_multiplication_x:
+web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction: | Faban (close) | :running: | :heavy_multiplication_x:|:heavy_multiplication_x:
+web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:construction:|:construction: | Faban | :running: | :heavy_multiplication_x: |:heavy_multiplication_x:
 
 [*] are online services workloads.
 
