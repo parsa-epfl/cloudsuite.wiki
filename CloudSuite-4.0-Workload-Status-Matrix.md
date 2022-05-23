@@ -10,7 +10,7 @@ in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:he
 fb-oss-performance*|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction: | Siege (close) | :running: | :heavy_check_mark:|:heavy_multiplication_x:
 graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |-|No|:heavy_check_mark:|:heavy_multiplication_x:
 media-streaming*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |httperf|:running:|:heavy_check_mark:|:heavy_multiplication_x:
-web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction: | Faban (close) | :running: | :heavy_multiplication_x:|:heavy_multiplication_x:
+web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction: | Faban (close) | :running: | :heavy_check_mark:|:heavy_multiplication_x:
 web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:construction:|:construction: | Faban | :running: | :heavy_multiplication_x: |:heavy_multiplication_x:
 
 [*] are online services workloads.
