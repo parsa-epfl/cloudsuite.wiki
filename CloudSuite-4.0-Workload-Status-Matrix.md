@@ -5,7 +5,7 @@ Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on
 data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#330)|-| No|:heavy_check_mark:|:heavy_multiplication_x:
 data-caching*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| open | [Link](https://github.com/parsa-epfl/cloudsuite/wiki/Tuning-Process-of-Data-Caching)|:heavy_check_mark:|:heavy_multiplication_x:
 data-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x:[1] | YCSB (Close++) | [Link](https://github.com/parsa-epfl/cloudsuite/wiki/Turing-Process-of-Data-Serving)|:heavy_check_mark:|:heavy_multiplication_x:
-django-workload*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graphite-webtier: :construction:|:construction: | Siege (Close) | No |:heavy_multiplication_x:|:heavy_multiplication_x:
+django-workload*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graphite-webtier: :construction:|:construction: | Siege (Close) | No |:heavy_check_mark:|:heavy_multiplication_x:
 in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#323) |- | No | :heavy_check_mark:|:heavy_multiplication_x:
 fb-oss-performance*|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction: | Siege (close) | :running: | :heavy_check_mark:|:heavy_multiplication_x:
 graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |-|No|:heavy_check_mark:|:heavy_multiplication_x:
