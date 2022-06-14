@@ -13,5 +13,4 @@ The client container saturates at 200 sessions/s and cannot sustain a higher loa
 The client container saturates at 200 sessions/s and cannot sustain a higher load.  
 ![media_streaming_2cores_pf](https://user-images.githubusercontent.com/72558613/173322510-6390a1dd-6063-4260-ab8f-fa7242a1b448.jpeg)
 
-
  
