@@ -1,5 +1,5 @@
 ### Single core for the server. The client and server containers are on two different machines. 
-The network bandwidth saturates at 870 Mbps.
+The network bandwidth saturates at 870 Mbps. All failures are client timeouts.
 ![media_streaming_remote_sc](https://user-images.githubusercontent.com/72558613/173522178-38d6db76-8ce7-4dda-866c-e59321f8f5a8.jpeg)
 
 
