@@ -11,4 +11,9 @@
 ### Tuning inside of QEMU: Single core for the server. The client and server containers are on the same virtual machine. 
 ![web-search_tuning_qflex](https://user-images.githubusercontent.com/72558613/173543114-67ba8f74-911b-48a6-b178-42370dc5620a.jpeg)
 
+### Tuning inside of QEMU: 4 core for the server. The client and server containers are on the same virtual machine.
+![web_search_4cores_qflex](https://user-images.githubusercontent.com/72558613/173781588-bf19d8c9-5f49-46e9-b646-e940ad6d71f4.jpeg)
+
+### Tuning inside of QEMU: 16 cores for the server. The client and server containers are on the same virtual machine.  
+![web_search_16cores_qflex](https://user-images.githubusercontent.com/72558613/173781642-f7582fae-10ba-4762-beb3-344b28a26327.jpeg)
 
