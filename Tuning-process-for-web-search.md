@@ -15,5 +15,6 @@
 ![web_search_4cores_qflex](https://user-images.githubusercontent.com/72558613/173781588-bf19d8c9-5f49-46e9-b646-e940ad6d71f4.jpeg)
 
 ### Tuning inside of QEMU: 16 cores for the server. The client and server containers are on the same virtual machine.  
-![web_search_16cores_qflex](https://user-images.githubusercontent.com/72558613/173781642-f7582fae-10ba-4762-beb3-344b28a26327.jpeg)
+![web_search_qemu_16cores](https://user-images.githubusercontent.com/72558613/174540793-972854bf-faf8-42da-bd23-40faf4eb1c06.jpeg)
+
 
