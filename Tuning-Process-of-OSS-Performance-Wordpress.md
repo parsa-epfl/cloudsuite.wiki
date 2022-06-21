@@ -55,3 +55,23 @@ We try to vary the number of threads that can be used by the FastCGI, but it doe
 ![](oss-wordpress-fastcgi/4cores.svg)
 
 ![](oss-wordpress-fastcgi/6cores.svg)
+
+
+### Reference Result (FPM)
+
+Configuration: PARSA clusters, Xeon X5670 @ 2.93GHz, 23GB DRAM
+
+Node n125: running database server, without any constraints.
+Node n133: Running FastCGI and siege. They are in different NUMA nodes. 
+
+Zero-load latency: 23.5ms
+
+Research target: web server container. No limitation for database.
+
+![](oss-wordpress-fpm/1core-wordpress.svg)
+
+![](oss-wordpress-fpm/2core-wordpress.svg)
+
+![](oss-wordpress-fpm/4core-wordpress.svg)
+
+![](oss-wordpress-fpm/6core-wordpress.svg)
