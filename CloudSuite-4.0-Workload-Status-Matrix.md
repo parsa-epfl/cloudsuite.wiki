@@ -1,6 +1,6 @@
 :heavy_check_mark:: Done  :heavy_multiplication_x::Failed  :construction:: Not Supported  :running::Being Tested
 
-Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Load generator|Tuned?|Automated|Instrumentation
+Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Load generator|Tuned?|Automated|Measurement
 -|-|-|-|-|-|-|-|-|-|-
 data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#330)|-| No|:heavy_check_mark:|:heavy_multiplication_x:
 data-caching*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| open | [Link](https://github.com/parsa-epfl/cloudsuite/wiki/Tuning-Process-of-Data-Caching)|:heavy_check_mark:|:heavy_multiplication_x:
