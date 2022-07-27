@@ -52,7 +52,7 @@ graph-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 2.4.5 (2020
 in-memory-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 2.4.5 (2020) <br /> Scala 2.11.12 (2017)
 media-streaming|datasets: raw plain text files <br /> no encryption | dataset: real videos <br /> TLSv3 encryption <br /> bug fixes
 web-search|client: openjdk7<br /> server: Solr 5.2.1 (2015) | client: openjdk11 <br /> Solr 6.6.6 (2019)
-web-serving| Ubuntu 14.04 <br /> Elgg 1.9.3 (2014) <br /> Php 5 | Ubuntu 20.04 <br /> Elgg 3.3.20 (2021) <br /> Php 7.4
+web-serving| Ubuntu 14.04 <br /> Elgg 1.9.3 (2014) <br /> Php 5 (2016) | Ubuntu 20.04 <br /> Elgg 3.3.20 (2021) <br /> Php 7.4 (2019)
 
 
 
