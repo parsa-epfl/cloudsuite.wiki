@@ -38,3 +38,21 @@ Exception (org.apache.cassandra.exceptions.ConfigurationException) encountered d
 ERROR [main] 2021-07-19 18:18:01,079 CassandraDaemon.java:774 - Exception encountered during startup: Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
 Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
 ```
+
+Comparison Between CS3 and CS4
+|Software|CS3|CS4|
+-|-|-
+OS|Ubuntu 16.04|Debian Buster
+data-analytics|Hadoop 2.7.4 (2017) <br /> Mahoot 0.12.2 (2016) <br /> dataset: enwiki-latest-pages-articles1.xml-p10p30302.bz2 |Hadoop 2.10.1 (2020) <br /> Mahoot 0.13.0 (2017) <br /> dataset: enwiki-latest-pages-articles1.xml-p1p41242.bz2
+data-caching|Memcached 1.4.24 (2015) | Memcached 1.6.10 (2021)
+data-serving|Cassandra 2.1.12 (2015) <br /> YCSB 0.3.0 (2015) | Cassandra 3.11.6 (2020) <br /> YCSB 0.14.0 (2018)
+django-workload|-|Added in CS4
+fb-oss-performance|-|Added in CS4
+graph-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 2.4.5 (2020) <br /> Scala 2.11.12 (2017)
+in-memory-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 2.4.5 (2020) <br /> Scala 2.11.12 (2017)
+media-streaming|datasets: raw plain text files <br /> no encryption | dataset: real videos <br /> TLSv3 encryption <br /> bug fixes
+web-search|client: openjdk7<br /> server: Solr 5.2.1 (2015) | client: openjdk11 <br /> Solr 6.6.6 (2019)
+web-serving| Ubuntu 14.04 <br /> Elgg 1.9.3 (2014) <br /> Php 5 | Ubuntu 20.04 <br /> Elgg 3.3.20 (2021) <br /> Php 7.4
+
+
+
