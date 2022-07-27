@@ -15,7 +15,7 @@ web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|
 
 [*] are online services workloads.
 
-Dataset|Build on x86|Build on ARM|Build on RISC-V|Required by
+Software Package|Build on x86|Build on ARM|Build on RISC-V|Required by
 -|-|-|-|-
 twitter-dataset-graph|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graph-analytics
 movielens-dataset|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-
