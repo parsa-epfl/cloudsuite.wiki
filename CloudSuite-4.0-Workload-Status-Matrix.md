@@ -43,7 +43,7 @@ Comparison Between CS3 and CS4
 |Software|CS3|CS4|
 -|-|-
 OS|Ubuntu 16.04|Debian Buster
-data-analytics|Hadoop 2.7.4 (2017) <br /> Mahoot 0.12.2 (2016) <br /> dataset: enwiki-latest-pages-articles1.xml-p10p30302.bz2 |Hadoop 2.10.1 (2020) <br /> Mahoot 0.13.0 (2017) <br /> dataset: enwiki-latest-pages-articles1.xml-p1p41242.bz2
+data-analytics|Hadoop 2.7.4 (2017) <br /> Mahout 0.12.2 (2016) <br /> dataset: enwiki-latest-pages-articles1.xml-p10p30302.bz2 |Hadoop 2.10.1 (2020) <br /> Mahout 0.13.0 (2017) <br /> dataset: enwiki-latest-pages-articles1.xml-p1p41242.bz2
 data-caching|Memcached 1.4.24 (2015) | Memcached 1.6.15 (2022)
 data-serving|Cassandra 2.1.12 (2015) <br /> YCSB 0.3.0 (2015) | Cassandra 3.11.6 (2020) <br /> YCSB 0.14.0 (2018)
 django-workload|-|Added in CS4
