@@ -10,7 +10,7 @@ in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:he
 fb-oss-performance*|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction:|:construction:|:construction: | Siege (close) | [Mediawiki](https://github.com/parsa-epfl/cloudsuite/wiki/Tuning-Process-of-OSS-Performance-MediaWiki), [Wordpress](https://github.com/parsa-epfl/cloudsuite/wiki/Tuning-Process-of-OSS-Performance-Wordpress), [Drupal8](https://github.com/parsa-epfl/cloudsuite/wiki/Tuning-Process-of-OSS-Performance-Drupal8) | :heavy_check_mark:|:heavy_multiplication_x:
 graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |-|No|:heavy_check_mark:|:heavy_multiplication_x:
 media-streaming*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |httperf|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x:
-web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction: | Faban (close) | :heavy_check_mark: | :heavy_check_mark:|:heavy_multiplication_x:
+web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x: | Faban (close) | :heavy_check_mark: | :heavy_check_mark:|:heavy_multiplication_x:
 web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:heavy_check_mark:|:heavy_check_mark: | Faban | :running: | :heavy_multiplication_x: |:heavy_multiplication_x:
 
 [*] are online services workloads.
