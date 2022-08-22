@@ -11,7 +11,7 @@ fb-oss-performance*|:heavy_check_mark:|:heavy_check_mark:|:construction:|:constr
 graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |-|No|:heavy_check_mark:|:heavy_multiplication_x:
 media-streaming*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark: |httperf|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x:
 web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:construction:|:construction: | Faban (close) | :heavy_check_mark: | :heavy_check_mark:|:heavy_multiplication_x:
-web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:construction:|:construction: | Faban | :running: | :heavy_multiplication_x: |:heavy_multiplication_x:
+web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:running:|:heavy_check_mark:|:heavy_check_mark: | Faban | :running: | :heavy_multiplication_x: |:heavy_multiplication_x:
 
 [*] are online services workloads.
 
@@ -52,7 +52,7 @@ graph-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 2.4.5 (2020
 in-memory-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 2.4.5 (2020) <br /> Scala 2.11.12 (2017)
 media-streaming|datasets: raw plain text files <br /> no encryption | dataset: real videos <br /> TLSv3 encryption <br /> bug fixes
 web-search|client: openjdk7<br /> server: Solr 5.2.1 (2015), java: openjdk7 | client: openjdk11 <br /> server: Solr 6.6.6 (2019), java: adoptopenjdk8
-web-serving| Ubuntu 14.04 <br /> Elgg 1.9.3 (2014) <br /> Php 5 (2016) <br /> MySQL 5.5.62 (2018) <br /> Memcached 1.4.14 (2012) | Ubuntu 20.04 <br /> Elgg 3.3.20 (2021) <br /> Php 7.4 (2019) <br /> MariaDB 10.3.29 (2021) <br /> Memcached 1.6.15 (2022)
+web-serving| Ubuntu 14.04 <br /> Elgg 1.9.3 (2014) <br /> Php 5 (2016) <br /> MySQL 5.5.62 (2018) <br /> Memcached 1.4.14 (2012) | Ubuntu 20.04 <br /> Elgg 4.3 (2022) <br /> Php 8.1 (2022) <br /> MariaDB 10.3.29 (2021) <br /> Memcached 1.6.15 (2022)
 
 
 
