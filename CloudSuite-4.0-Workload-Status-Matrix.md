@@ -9,7 +9,7 @@ in-memory-analytics|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|:
 graph-analytics|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:||-|No|:heavy_check_mark:|:heavy_multiplication_x:
 media-streaming*|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:||httperf|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x:
 web-search*|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|:heavy_multiplication_x: | Faban (close) | :heavy_check_mark: | :heavy_check_mark:|:heavy_multiplication_x:
-web-serving*|:heavy_check_mark:||:heavy_check_mark:|:running:|:heavy_check_mark:|:heavy_check_mark: | Faban | :running: | :heavy_multiplication_x: |:heavy_multiplication_x:
+web-serving*|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:| | Faban | :running: | :heavy_multiplication_x: |:heavy_multiplication_x:
 
 [*] are online services workloads.
 
