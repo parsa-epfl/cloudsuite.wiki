@@ -1,3 +1,18 @@
+Comparison Between CS3 and CS4
+|Software|CS3|CS4|
+-|-|-
+OS|Ubuntu 16.04|Ubuntu 22.04
+data-analytics|Hadoop 2.7.4 (2017) <br /> Mahout 0.12.2 (2016) <br /> dataset: enwiki-latest-pages-articles1.xml-p10p30302.bz2 |Hadoop 2.10.1 (2020) <br /> Mahout 14.1 (2017) <br /> dataset: enwiki-latest-pages-articles1.xml-p1p41242.bz2
+data-caching|Memcached 1.4.24 (2015) | Memcached 1.6.15 (2022)
+data-serving|Cassandra 2.1.12 (2015) <br /> YCSB 0.3.0 (2015) <br /> OpenJDK 9 (2017) | Cassandra 4.1.0 (2022) <br /> YCSB 0.14.0 (2018) <br /> OpenJDK 11 (2018)
+graph-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 3.3.2 (2023) <br /> Scala 2.13 (2019)
+in-memory-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 3.3.2 (2023) <br /> Scala 2.13 (2019)
+media-streaming|datasets: raw plain text files <br /> no encryption | dataset: real videos <br /> TLSv3 encryption <br /> bug fixes
+web-search| Solr 5.2.1 (2015), OpenJDK 7 (2011) | Solr 9.0 (2022), OpenJDK 17 (2021)
+web-serving| Elgg 1.9.3 (2014) <br /> Php 5 (2016) <br /> MySQL 5.5.62 (2018) <br /> Memcached 1.4.14 (2012) | Elgg 4.3 (2022) <br /> Php 8.1 (2022) <br /> MariaDB 10.3.29 (2021) <br /> Memcached 1.6.15 (2022)
+
+Progress matrix:
+
 :heavy_check_mark:: Done  :heavy_multiplication_x::Failed  :construction:: Not Supported  :running::Being Tested
 
 Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Load generator|Tuned?|Automated|Measurement| QFlex
@@ -34,18 +49,7 @@ ERROR [main] 2021-07-19 18:18:01,079 CassandraDaemon.java:774 - Exception encoun
 Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
 ```
 
-Comparison Between CS3 and CS4
-|Software|CS3|CS4|
--|-|-
-OS|Ubuntu 16.04|Ubuntu 22.04
-data-analytics|Hadoop 2.7.4 (2017) <br /> Mahout 0.12.2 (2016) <br /> dataset: enwiki-latest-pages-articles1.xml-p10p30302.bz2 |Hadoop 2.10.1 (2020) <br /> Mahout 14.1 (2017) <br /> dataset: enwiki-latest-pages-articles1.xml-p1p41242.bz2
-data-caching|Memcached 1.4.24 (2015) | Memcached 1.6.15 (2022)
-data-serving|Cassandra 2.1.12 (2015) <br /> YCSB 0.3.0 (2015) <br /> OpenJDK 9 (2017) | Cassandra 4.1.0 (2022) <br /> YCSB 0.14.0 (2018) <br /> OpenJDK 11 (2018)
-graph-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 3.3.2 (2023) <br /> Scala 2.13 (2019)
-in-memory-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 3.3.2 (2023) <br /> Scala 2.13 (2019)
-media-streaming|datasets: raw plain text files <br /> no encryption | dataset: real videos <br /> TLSv3 encryption <br /> bug fixes
-web-search| Solr 5.2.1 (2015), OpenJDK 7 (2011) | Solr 9.0 (2022), OpenJDK 17 (2021)
-web-serving| Elgg 1.9.3 (2014) <br /> Php 5 (2016) <br /> MySQL 5.5.62 (2018) <br /> Memcached 1.4.14 (2012) | Elgg 4.3 (2022) <br /> Php 8.1 (2022) <br /> MariaDB 10.3.29 (2021) <br /> Memcached 1.6.15 (2022)
+
 
 
 
