@@ -17,7 +17,7 @@ Software Package|Build on x86|Build on ARM|Build on RISC-V|Required by
 -|-|-|-|-
 twitter-dataset-graph|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|graph-analytics
 movielens-dataset|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|-
-OpenJDK 11|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|hadoop:2.10.1 cassandra:3.11.6 django:graphite-statsd siege:4.0.3rc3 spark:2.4.5 faban:1.4 web-serving web-search
+OpenJDK 11 (2018) |:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|hadoop:2.10.1 cassandra:3.11.6 django:graphite-statsd siege:4.0.3rc3 spark:2.4.5 faban:1.4 web-serving web-search
 hadoop:2.10.1|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|data-analytics
 cassandra:3.11.6|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|data-caching data-serving django-workload:cassandra
 memcached:1.6.15|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|django-workload:memcached web-serving data-caching
@@ -40,11 +40,11 @@ Comparison Between CS3 and CS4
 OS|Ubuntu 16.04|Ubuntu 22.04
 data-analytics|Hadoop 2.7.4 (2017) <br /> Mahout 0.12.2 (2016) <br /> dataset: enwiki-latest-pages-articles1.xml-p10p30302.bz2 |Hadoop 2.10.1 (2020) <br /> Mahout 14.1 (2017) <br /> dataset: enwiki-latest-pages-articles1.xml-p1p41242.bz2
 data-caching|Memcached 1.4.24 (2015) | Memcached 1.6.15 (2022)
-data-serving|Cassandra 2.1.12 (2015) <br /> YCSB 0.3.0 (2015) <br /> OpenJDK 9 | Cassandra 4.1.0 (2022) <br /> YCSB 0.14.0 (2018) <br /> OpenJDK 11
+data-serving|Cassandra 2.1.12 (2015) <br /> YCSB 0.3.0 (2015) <br /> OpenJDK 9 (2017) | Cassandra 4.1.0 (2022) <br /> YCSB 0.14.0 (2018) <br /> OpenJDK 11 (2018)
 graph-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 3.3.2 (2023) <br /> Scala 2.13 (2019)
 in-memory-analytics|Spark 2.1.0 (2016) <br /> Scala 2.10.4 (2017)| Spark 3.3.2 (2023) <br /> Scala 2.13 (2019)
 media-streaming|datasets: raw plain text files <br /> no encryption | dataset: real videos <br /> TLSv3 encryption <br /> bug fixes
-web-search|client: OpenJDK 7<br /> server: Solr 5.2.1 (2015), OpenJDK 7 | client: OpenJDK 17 <br /> server: Solr 9.0 (2022), OpenJDK 17
+web-search| Solr 5.2.1 (2015), OpenJDK 7 (2011) | Solr 9.0 (2022), OpenJDK 17 (2021)
 web-serving| Elgg 1.9.3 (2014) <br /> Php 5 (2016) <br /> MySQL 5.5.62 (2018) <br /> Memcached 1.4.14 (2012) | Elgg 4.3 (2022) <br /> Php 8.1 (2022) <br /> MariaDB 10.3.29 (2021) <br /> Memcached 1.6.15 (2022)
 
 
