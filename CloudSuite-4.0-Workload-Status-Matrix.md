@@ -15,16 +15,16 @@ Progress matrix:
 
 :heavy_check_mark:: Done  :heavy_multiplication_x::Failed  :construction:: Not Supported  :running::Being Tested
 
-Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Load generator|Automated|Measurement
--|-|-|-|-|-|-|-|-|-
-data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#330)|-|:heavy_check_mark:|:heavy_multiplication_x:
-data-caching*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| open |:heavy_check_mark:|:heavy_multiplication_x:
-data-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|No JIT| YCSB (Close++)|:heavy_check_mark:|:heavy_multiplication_x:
-in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#323) |- | :heavy_check_mark:|:heavy_multiplication_x:
-graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||-|No|:heavy_check_mark:|:heavy_multiplication_x:
-media-streaming*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|httperf|:heavy_check_mark:|:heavy_multiplication_x:
-web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x: | Faban (close) | :heavy_check_mark:|:heavy_multiplication_x:
-web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|No JIT| Faban | :heavy_multiplication_x: |:heavy_multiplication_x:
+Benchmark|Build on x86|Run on x86|Build on ARM|Run on ARM|Build on RISC-V|Run on RISC-V|Load generator
+-|-|-|-|-|-|-|-
+data-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#330)|-
+data-caching*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:| open
+data-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|No JIT| YCSB (Close-loop)
+in-memory-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#323) |-
+graph-analytics|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:x:(#323)|-
+media-streaming*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|httperf
+web-search*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_multiplication_x: | Faban (close-loop)
+web-serving*|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|No JIT| Faban (close-loop) 
 
 [*] are online services workloads.
 
