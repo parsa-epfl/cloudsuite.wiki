@@ -42,14 +42,3 @@ mysql:mariadb-10.3|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|web-
 faban:1.4|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|web-search web-serving
 
 
-[1]: Cannot parse address inside docker:
-```
-Exception (org.apache.cassandra.exceptions.ConfigurationException) encountered during startup: Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
-ERROR [main] 2021-07-19 18:18:01,079 CassandraDaemon.java:774 - Exception encountered during startup: Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
-Unknown listen_address 'fec0::5054:ff:fe12:3456 10.0.2.15 172.17.0.1 fe80::5054:ff:fe12:3456 fe80::42:d8ff:feaf:1710'
-```
-
-
-
-
-
